@@ -1,0 +1,298 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body >
+    <div class="bg-white shadow-lg lg:p-10 p-5">
+        <!-- THis is header Section -->
+        <header class=" flex items-center justify-between lg:gap-4 gap-0">
+            
+            <img class="lg:h-[60px] lg:w-[60px] h-[40px] sm:w-[40px]   hover:cursor-pointer" src="/logo.png" alt="Website-logo">
+            <div class=" h-10 lg:border-2 md:border-2 border-0 flex justify-between items-center gap-1.5 sm:w-auto">
+                <input class="flex-grow outline-0  lg:h-10 md:h-10 lg:px-2 md:px-2 h-5 lg:w-auto md:w-auto w-0 "  type="text" placeholder="Find a reipe or ingredient">
+                <div class="h-full lg:px-5 md:px-5 px-0 w-full  flex items-center lg:flex md:flex hidden justify-center lg:border-l-2 md:border-l-2 border-l-0 bg-amber-600 hover:bg-[#B53811] cursor-pointer"><i class="  fa-solid fa-magnifying-glass text-white"></i>
+                </div>
+            
+            </div>
+            
+            <div class="hover:cursor-pointer text-[20px]">
+                <a href="#"><i class="text-amber-700 fa-solid fa-circle-user"></i></a>
+                <a class="font-bold lg:flex hidden" href="#">log in</a>
+
+            </div>
+            <div class="flex items-center gap-5 text-[18px]">
+                <div class="relative group">
+                    <a class=" hover:text-amber-500  hover:font-bold transition-all duration-75 lg:flex   hidden" href="#">Magazine</a>
+                    <div class="hidden group-hover:flex flex-col w-[250px] absolute top-full  bg-white shadow-lg  rounded z-10 ">
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] transition-all duration-150" href="#">Subscribe</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] transition-all duration-150" href="#">Manage Your Subscription</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] transition-all duration-150" href="#">Give a Gift Subscription</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] transition-all duration-150" href="#">Get Help</a>
+                    </div>
+                </div>
+                <a class=" hover:text-amber-500 hover:font-bold transition-all duration-75 lg:flex hidden" href="#">Newsletters</a>
+                <a class=" hover:text-amber-500 hover:font-bold transition-all duration-75 lg:flex hidden" href="#">sweepstakes</a>
+            </div>
+                
+            <div class="flex items-center gap-1.5 font-bold">
+                <i class="text-[#E17100] text-3xl fa-solid fa-heart"></i>
+                <p class="text-3xl "><span class="text-[#E17100]">our</span>recipe</p>
+                
+
+            </div>
+            <div class="lg:hidden flex-col cursor-pointer">
+              <div class="h-1.5 w-[25px] bg-[black] m-0.5"></div>
+              <div class="h-1.5 w-[25px] bg-[black] m-0.5"></div>
+              <div class="h-1.5 w-[25px] bg-[black] m-0.5"></div>
+            </div>
+            <div class="text-[#ff8321]  text-[30px] hover:text-[#B53811] lg:hidden flex">
+              <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+            </div>
+        </header>
+        <div class="flex justify-between items-center  pt-[20px] ">
+            <div class=" lg:flex md:flex hidden lg:gap-[30px] md:gap-[20px]  gap-[10px] font-bold">
+                <div class="relative group">
+                    <a class=" hover:underline  hover:font-bold transition-all duration-75" href="#">FAST FOOD</a>
+                    <div class="hidden group-hover:flex flex-col w-[180PX] absolute top-full  bg-white shadow-lg  rounded z-10 ">
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">BURGER</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">FRENCH FRY</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">PIZZA</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">HOT DOG</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">CHICKEN WRAP</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">STICK</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">NOODLES</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">SANDWICHES </a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">DRINKS</a>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <a class=" hover:underline  hover:font-bold transition-all duration-75" href="#">DINNER</a>
+                    <div class="hidden group-hover:flex flex-col w-[240PX] absolute top-full  bg-white shadow-lg  rounded z-10 ">
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">RICE & CURRY</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">MEAT</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">FISH</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">SALADS & LIGHT DISHES</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">ROTI & PARATHA</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">SOUP</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">DESSERT</a>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <a class=" hover:underline  hover:font-bold transition-all duration-75" href="#">TRADITIONAL FOOD</a>
+                    <div class="hidden group-hover:flex flex-col w-[280px] absolute top-full  bg-white shadow-lg  rounded z-10 ">
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">PITHA</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">PANTA BHAT WITH HILSA FISH</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">SHAHI KHICHURI</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">TEHRI</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">HALWA</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">ROSHMALAI </a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">SHEER KHURMA</a>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <a class=" hover:underline  hover:font-bold transition-all duration-75" href="#">OCCATIONS</a>
+                    <div class="hidden group-hover:flex flex-col w-[190px] absolute top-full  bg-white shadow-lg  rounded z-10 ">
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">PULAO</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">ROAST CHICKEN</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">FRIED RICE</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">PAYESH</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">FALAHAR</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">HALIM</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">KEBAB</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">BORHANI</a>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <a class=" hover:underline  hover:font-bold transition-all duration-75" href="#">BIRYANI</a>
+                    <div class="hidden group-hover:flex flex-col w-[230px] absolute top-full  bg-white shadow-lg  rounded z-10 ">
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">KACCHI BIRYANI</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">CHICKEN BIRYANI</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">MUTTON BIRYANI</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">HYDERABADI BIRYANI</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">LUCKNOWI BIRYANI</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">SHAHI BIRYANI</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">KASHMIRI BIRIYANI</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">DUM BIRYANI</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">FISH BIRYANI</a>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <a class=" hover:underline  hover:font-bold transition-all duration-75" href="#">NEWS</a>
+                    <div class="hidden group-hover:flex flex-col w-[250px] absolute top-full  bg-white shadow-lg  rounded z-10 ">
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">CELEBRITY</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">ENTERTAINMENT</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">NEWSPAPER</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">SERVICE AGREEMENT</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">MOU</a>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <a class=" hover:underline  hover:font-bold transition-all duration-75" href="#">ABOUT US</a>
+                    <div class="hidden group-hover:flex flex-col w-[250px] absolute top-full  bg-white shadow-lg  rounded z-10 ">
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">OUTLET</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">OUR STAFF</a>
+                        <a class="px-4 py-2  hover:bg-[#808080] text-[black] hover:text-[white] hover:underline transition-all duration-150" href="#">OUR DIGITAL MARKET</a>
+                    </div>
+                </div>
+            </div>
+             <div class="text-[#ff8321] text-[30px] hover:text-[#B53811] lg:flex hidden">
+              <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+            </div>
+        </div>
+    </div>
+    <!-- This is Hero Section -->
+     <div class="relative">
+        <img class="w-full " src="/Main Image.jpg" alt="Main Image">
+        <div class=" font-bold text-[white]  absolute bottom-28 left-14 text-center  lg:text-[40px] lg:w-[670px] w-[370px]  md:text-[30px] text-[20px]">“Good taste not only enhances food flavor, but also beautiful life”</div>
+
+     </div>
+     <!-- This is Section -->
+      
+     <div class="flex flex-col items-center shadow-lg">
+        <p class="text-4xl font-extrabold mb-[20px] mt-[40px]">Our Best Recipe</p>
+    
+      <div class="bg-[#F5F6EA] px-[40px] flex lg:flex-row flex-col w-full justify-between py-6" >
+        
+        <div class="lg:w-[290px] w-auto flex flex-col items-center shadow-lg relative lg:my-0 my-4">
+            <img class="lg:w-[290px] justify-center items-center w-auto lg:h-[250px]" src="/images2.jfif" alt="">
+            <h1 class="font-bold text-3xl px-[10px] pt-[15px] pb-[5px]" >Description</h1>
+
+            <div class="px-[15px] pb-[50px]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt, obcaecati, possimus ullam aliquid distinctio eligendi qui dicta dolores laborum labore excepturi! Repellendus soluta quam nihil consequuntur harum ad voluptate quasi ducimus repudiandae minima, cum commodi!</div>
+            <button class="font-bold cursor-pointer active:scale-95 active:text-black absolute bottom-[15px] right-[10px] border px-[10px] py-[3px] bg-[#E17100] text-[white]">Read More</button>
+        </div>
+        <div class="lg:w-[290px] w-auto flex flex-col items-center shadow-lg relative lg:my-0 my-4">
+            <img class="lg:w-[290px] justify-center items-center w-auto lg:h-[250px]" src="/images3.jfif" alt="">
+            <h1 class="font-bold text-3xl px-[10px] pt-[15px] pb-[5px]" >Description</h1>
+            <div class="px-[15px] pb-[50px]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi totam fuga, delectus eligendi at sunt ratione a tempora animi vero! Ab repudiandae ipsum culpa fugiat.</div>
+            <button class="font-bold cursor-pointer active:scale-95 active:text-black absolute bottom-[15px] right-[10px] border px-[10px] py-[3px] bg-[#E17100] text-[white]">Read More</button>
+        </div>
+        <div class="lg:w-[290px] w-auto flex flex-col items-center shadow-lg relative lg:my-0 my-4">
+            <img class="lg:w-[290px] justify-center items-center w-auto lg:h-[250px]" src="/images1.jfif" alt="">
+            <h1 class="font-bold text-3xl px-[10px] pt-[15px] pb-[5px]" >Description</h1>
+            <div class="px-[15px] pb-[50px]">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Distinctio quod laboriosam alias similique impedit blanditiis, dolor recusandae quisquam aperiam explicabo incidunt quae maxime saepe ad eos vero optio quibusdam facilis?</div>
+            <button class="font-bold cursor-pointer active:scale-95 active:text-black absolute bottom-[15px] right-[10px] border px-[10px] py-[3px] bg-[#E17100] text-[white]">Read More</button>
+       
+        </div>
+        <div class="lg:w-[290px] w-auto flex flex-col items-center shadow-lg relative lg:my-0 my-4">
+            <img class="lg:w-[290px] justify-center items-center w-auto lg:h-[250px]" src="/images4.jfif" alt="">
+            <h1 class="font-bold text-3xl px-[10px] pt-[15px] pb-[5px]" >Description</h1>
+            <div class="px-[15px] pb-[50px]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Est necessitatibus consequuntur explicabo ullam iste dolorem exercitationem, cumque quia commodi repudiandae laudantium placeat enim doloremque quaerat molestiae quos. Reprehenderit architecto aut earum asperiores.</div>
+            <button class="font-bold cursor-pointer active:scale-95 active:text-black absolute bottom-[15px] right-[10px] border px-[10px] py-[3px] bg-[#E17100] text-[white]">Read More</button>
+       
+        </div>
+
+      </div>
+        <div class="bg-[#F5F6EA] px-[40px] flex lg:flex-row flex-col w-full justify-between py-6" >
+        
+        <div class="lg:w-[290px] w-auto flex flex-col items-center shadow-lg relative lg:my-0 my-4">
+            <img class="lg:w-[290px] justify-center items-center w-auto lg:h-[250px]" src="/images6.jfif" alt="">
+            <h1 class="font-bold text-3xl px-[10px] pt-[15px] pb-[5px]" >Description</h1>
+            <div class="px-[15px] pb-[50px]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Non magni necessitatibus impedit assumenda facilis dolor incidunt molestias! Est nemo reiciendis dolorem fugit nobis dicta consequatur suscipit rerum atque?</div>
+            <button class="font-bold cursor-pointer active:scale-95 active:text-black absolute bottom-[15px] right-[10px] border px-[10px] py-[3px] bg-[#E17100] text-[white]">Read More</button>
+       
+        </div>
+        <div class="lg:w-[290px] w-auto flex flex-col items-center shadow-lg relative lg:my-0 my-4">
+            <img class="lg:w-[290px] justify-center items-center w-auto lg:h-[250px]" src="/images8.jfif" alt="">
+            <h1 class="font-bold text-3xl px-[10px] pt-[15px] pb-[5px]" >Description</h1>
+            <div class="px-[15px] pb-[50px]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum magnam facilis, ea tempora laborum ullam ipsa. Dolore illo culpa, a corporis quae perferendis, esse eum pariatur, ea qui libero. Possimus similique cum et placeat aspernatur.</div>
+            <button class="font-bold cursor-pointer active:scale-95 active:text-black absolute bottom-[15px] right-[10px] border px-[10px] py-[3px] bg-[#E17100] text-[white]">Read More</button>
+       
+        </div>
+        <div class="lg:w-[290px] w-auto flex flex-col items-center shadow-lg relative lg:my-0 my-4">
+            <img class="lg:w-[290px] justify-center items-center w-auto lg:h-[250px]" src="/images7.jfif" alt="">
+            <h1 class="font-bold text-3xl px-[10px] pt-[15px] pb-[5px]" >Description</h1>
+            <div class="px-[15px] pb-[50px]">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Magni hic aspernatur consequuntur enim consequatur corporis provident iste nulla eum molestias?</div>
+            <button class="font-bold cursor-pointer active:scale-95 active:text-black absolute bottom-[15px] right-[10px] border px-[10px] py-[3px] bg-[#E17100] text-[white]">Read More</button>
+       
+        </div>
+        <div class="lg:w-[290px] w-auto flex flex-col items-center shadow-lg relative lg:my-0 my-4">
+            <img class="lg:w-[290px] justify-center items-center w-auto lg:h-[250px]" src="/images5.jfif" alt="">
+            <h1 class="font-bold text-3xl px-[10px] pt-[15px] pb-[5px]" >Description</h1>
+            <div class="px-[15px] pb-[50px]">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cumque minima exercitationem placeat dicta impedit architecto repellat, quasi officia dolorum ullam neque molestias ea, deleniti nulla. Impedit facere eos similique cumque dicta dolor provident aliquid alias?</div>
+            <button class="font-bold cursor-pointer active:scale-95 active:text-black absolute bottom-[15px] right-[10px] border px-[10px] py-[3px] bg-[#E17100] text-[white]">Read More</button>
+       
+        </div>
+      </div>
+     </div>
+     <!-- This is Section -->
+        <div class="w-full bg-[#511116] text-[white] font-bold text-center py-[80px]">
+            <h1 class="text-[40px]">“ The only recipe is hard work, persistence, and belief”</h1>
+            <p class="text-3xl">Julen Lopetegui</p>
+            
+
+        </div>
+        
+        <!-- <div class="w-full bg-[#511116] text-[white] font-bold text-center py-[80px]">
+            <h1 class="text-[40px]">“A recipe is a story that ends with a good meal.”</h1>
+            <p class="text-3xl">Pat Conroy</p>
+
+        </div>
+        <div class="w-full bg-[#511116] text-[white] font-bold text-center py-[80px]">
+            <h1 class="text-[40px]">“A recipe has no soul. You, as the cook, must bring soul to the recipe”</h1>
+            <p class="text-3xl">Thomas Keller</p>
+
+        </div> -->
+     <div class="flex flex-col items-center mt-[40px]"  >
+        <h3 class="text-2xl font-bold p-[10px]">Meet the Family</h3>
+        <p class="w-[50%] text-center font-bold">Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis rem at delectus quaerat excepturi commodi eius consequuntur odio exercitationem aliquid sint deleniti sit quam et, aspernatur similique autem quasi labore.</p>
+    </div>
+        
+        <div class="lg:flex-row gap-[50px]  flex flex-col justify-around my-[50px] mx-[20px]">
+            <div class="bg-[#096968] flex-col inline-flex items-center justify-center px-7 py-7 text-[white] gap-2.5 rounded-[8px]">
+                <h2 class="font-bold text-4xl text-[white]">COOKS</h2>
+                <h5 class="font-bold text-2xl">The Scientist</h5>
+                <p  class="w-[250px] text-center">We rely on Science to explain the why and how of cooking</p>
+                <p class="text-[black] bg-[white] inline-flex px-[20px] py-[10px]  rounded-4xl font-bold">Meet Us in the Lab</p>
+
+            </div>
+            
+            <div class="bg-[#f8adad] flex-col inline-flex items-center justify-center px-7 py-7 text-[black] gap-2.5 rounded-[8px]">
+                <h2 class="font-bold text-4xl text-[black]">BD TEST KITCHEN</h2>
+                <h5 class="font-bold text-2xl">The Teacher</h5>
+                <p  class="w-[250px] text-center">We empower home cooks by inspiring confidence and creativity</p>
+                <p class="text-[black] bg-[white] inline-flex px-[20px] py-[10px]  rounded-4xl font-bold">Join Us in the Kitchen</p>
+
+            </div>
+            
+            <div class="bg-[#3C527E] flex-col inline-flex items-center justify-center px-7 py-7 text-[white] gap-2.5 rounded-[8px]">
+                <h2 class="font-bold text-4xl text-[white]">Cook's Country</h2>
+                <h5 class="font-bold text-2xl">The Explorer</h5>
+                <p  class="w-[250px] text-center">We bring the rich tapwestry of American cooking to your kitchen</p>
+                <p class="text-[black] bg-[white] inline-flex px-[20px] py-[10px]  rounded-4xl font-bold">Let's Hit the Road</p>
+
+            </div>
+        </div>
+        <!-- this is bottom Section -->
+        <div class="bg-[#F5F6EA]">
+             <div class=" py-7 flex justify-around items-center">
+            <div class="">
+                <img class="h-[60px], w-[60px] my-[15px] hover:cursor-pointer" src="/logo.png" alt="Website-logo">
+                <h3 class="font-bold text-[20px] my-[5px]">Follow Us:</h3>
+                <div class="text-2xl  text-[#E17100]">
+                    <a class="pr-3" href="#"><i class=" fa-brands fa-facebook"></i></a>
+                    <a class="pr-3" href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a class="pr-3" href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a class="pr-3" href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="flex flex-col font-bold underline">
+                <a href="#">About Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Services</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact</a>
+            </div>
+            
+         </div>
+         <p class="text-center"><a href="#"><i class="fa-solid fa-copyright"></i></a>2025Author All Rights Reserved</p>
+        </div>
+         
+        
+        
+   
+</body>
+</html> 
